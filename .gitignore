@@ -1,0 +1,45 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Uni-app
+uni-coffee/unpackage/
+uni-coffee-new/unpackage/
+coffee-mini/unpackage/
+
+# Temp
+*.tmp
+*.bak
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+._*
+
+# MiMoCode
+.mimocode/
